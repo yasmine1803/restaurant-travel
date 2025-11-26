@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/009787f4ab.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Tokyo Bite!</title>
+</head>
+<body>
+    <header id="banner">
+       <!--  navigation bar -->
+        <h3><a href="#home">Tokyo Bite!</a></h3>
+        <nav>           
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>           
+        </nav>
+    </header>
+    <main>
+        <!-- hero section using bootsrap -->
+        <section id="home" class="d-flex align-items-center justify-content-center text-center text-white">
+
+            <div style="background:rgba(0,0,0,0.6); padding:30px; border-radius:10px;">
+                <h1>Delecious Food Is Waiting For You!</h1>
+                <button class="btn btn-primary mt-3"><a href="#menu" style="color: antiquewhite;">MORE</a></button>
+            </div>
+
+        </section>      
+        <section id="menu" class="py-5">
+            <!-- menu items in cards using grid layout from bootstrap -->
+            <div class="container">
+                <h2  class="our-menu" class="text-center mb-4">Our Menu</h2>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card">
+                            <img src="maki.jpeg" class="card-img-top">
+                            <div class="card-body">
+                                <h5>Maki</h5>
+                                <p>Rice and fresh ingredients rolled in seaweed, sliced into bite-sized pieces for a light and flavorful experience.</p>
+                                <strong>18TND</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <img src="teriyaki.jpeg" class="card-img-top">
+                            <div class="card-body">
+                                <h5>Teriyaki</h5>
+                                <p>Grilled protein glazed with a sweet and savory teriyaki sauce, served juicy and full of rich umami flavor.</p>
+                                <strong>24TND</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <img src="nigiri.jpeg" class="card-img-top">
+                            <div class="card-body">
+                                <h5>Nigiri</h5>
+                                <p>Hand-pressed sushi rice topped with fresh slices of seafood for a simple and authentic taste.</p>
+                                <strong>17TND</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>       
+        <section id="about" class="py-5 bg-light" >
+            <!-- about section using grid layout from bootstrap -->
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <img src="interior.jpeg" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-6">
+                        <h2>About Us</h2>
+                        <p>At our sushi restaurant, we bring you the perfect blend of tradition and creativity. Using only fresh ingredients and carefully selected seafood, our chefs craft every dish with precision and passion to deliver authentic Japanese flavors with a modern touch. Whether you're dining in or taking away, discover a warm atmosphere and a true taste of Japan in every bite.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <!-- contact section using form for insertion information -->
+            <h2>Contact Us!</h2>
+            <form>
+                <label for="">Name</label><input type="text"><br>
+                <label for="">Email</label><input type="email" name="" id=""><br>
+                <label for="">Message</label><textarea name="" id="" ></textarea><br>
+                
+            </form>
+            <button type="submit">Place Order!</button>
+        </section>
+    </main>
+    <footer>
+        <!-- icons font awesome-->       
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <p>Copyright © 2025 All rights reserved.</p>
+    </footer>
+</body>
+</html>

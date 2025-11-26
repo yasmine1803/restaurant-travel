@@ -1,0 +1,28 @@
+/* fixing and aligning navigation bar banner */
+header img{
+    border-radius: 50px;
+}
+header{
+    position: fixed;
+    width: 100%;
+    z-index: 999;   
+}
+/* hero section and background image */
+#home{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url("thailand.jpg");
+    background-size: cover;
+}
+/* contact section */
+#contact{
+    margin-top: 50px;
+}
+/* footer section for icons and copyright info */
+footer{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}

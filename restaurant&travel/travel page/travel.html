@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/009787f4ab.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Nomadica</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <img src="logo.jpeg" width="60px" height="50px" alt="">
+            <a class="navbar-brand" href="#home" color: rgb(255, 84, 0) >Nomadica</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="nav justify-content-end ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#destinations">Destintions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tours">Tours</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- hero section using bootsrap -->
+        <section id="home" class="d-flex align-items-center justify-content-center text-center text-white" style="height: 700px;">
+            <div style="background:rgba(0,0,0,0.6); padding:30px; border-radius:10px;">
+                <h1>Discover the World, One Destination at a Time!</h1>
+                <h3>Adventure Awaits...</h3>
+                <button class="btn btn-primary mt-3"><a href="#contact" style="color: antiquewhite;">BOOK NOW!</a></button>
+            </div>
+        </section>      
+        <section id="menu" class="py-5">
+            <!-- destinations cards in cards using grid layout from bootstrap -->
+            <div class="container">
+                <h2  class="our-menu" class="text-center mb-4">Our Destintions</h2>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card">
+                            <img src="bali.jpeg" class="card-img-top">
+                            <div class="card-body">
+                                <h5>Bali</h5>
+                                <p>Experience the magic of Bali, where tropical beaches, lush rice terraces, and rich culture come together for the perfect island escape.</p>
+                                <button type="button" class="btn btn-outline-secondary"><a href="#" style="text-decoration: none;">Learn more</a></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <img src="egypt.jpeg" class="card-img-top">
+                            <div class="card-body">
+                                <h5>Egypt</h5>
+                                <p>Discover the wonders of ancient Egypt, from the majestic pyramids and the Nile River to vibrant markets and breathtaking desert landscapes.</p>
+                                <button type="button" class="btn btn-outline-secondary"><a href="#" style="text-decoration: none;">Learn more</a></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <img src="greece.jpeg" class="card-img-top">
+                            <div class="card-body">
+                                <h5>Greece</h5>
+                                <p>Explore the beauty of Greece with its crystal-clear waters, whitewashed islands, and historic landmarks that tell stories of a timeless civilization.</p>
+                                <button type="button" class="btn btn-outline-secondary"><a href="#" style="text-decoration: none;">Learn more</a></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>    
+        </section>
+        <section id="tours">
+
+            <!-- tour packs using bootstrap accordions -->
+            <div class="accordion" id="accordionExample">
+                <h2>Tour with us!</h2>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Adventure pack
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <p>Designed for thrill-seekers and explorers, <strong>our Adventure Travel Pack</strong> takes you beyond the usual tourist spots. Hike through breathtaking landscapes, experience exciting outdoor activities, and immerse yourself in local culture with guided excursions. From mountain treks to water sports, this pack is perfect for those who love adrenaline, discovery, and unforgettable experiences...<a href="#" style="text-decoration: none;"> View details</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Relaxation pack
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <p><strong>Our Relaxation Travel Pack</strong> is all about peace, comfort, and escape. Enjoy serene beaches, luxury stays, spa treatments, and calm surroundings designed to help you unwind. With smooth transportation and carefully selected resorts, this pack offers the perfect break from stress and a chance to recharge your body and mind... <a href="#" style="text-decoration: none;">View details.</a></p>
+                        </div>
+                    </div>
+                </div>          
+        </section>
+
+        <section id="contact">
+            <!-- contact section using bootstrap form -->
+            <div class="container">
+                <h2 class="contact-us" class="text-center mb-4">Contact Us</h2>
+                <div class="row justify-content-center">
+                    <div class="col-md-6">
+                        <form>
+                            <input type="text" class="form-control mb-3" placeholder="Your Name">
+                            <input type="email" class="form-control mb-3" placeholder="Your Email">
+                            <input type="text" class="form-control mb-3" placeholder="Your destination of interest">
+                            <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+                            <button class="btn btn-dark w-100">Book now!</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div>
+            <footer>
+                <!-- icons font awesome-->       
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <p>Copyright © 2025 All rights reserved.</p>
+            </footer>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</body>
+</html>
